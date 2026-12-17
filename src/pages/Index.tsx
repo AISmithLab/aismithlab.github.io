@@ -55,7 +55,7 @@ const Index = () => {
                 { name: "HyperStim?", url: "https://aismithlab.com/hyperstim/" },
                 { name: "CoBRA 🏆", url: "https://cobra.clawder.ai" },
                 { name: "PersonalDataHub", url: "https://github.com/AISmithLab/PersonalDataHub" },
-                { name: "PrivacyJury", url: "http://jury.privacydev.org/" },
+                { name: "PrivacyJury", url: "https://jury.aismithlab.com/" },
               ].map((tool) => (
                 <li
                   key={tool.name}
