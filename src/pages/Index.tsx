@@ -52,7 +52,7 @@ const Index = () => {
             <ul className="mt-3 space-y-1.5">
               {[
                 { name: "AICodingGym", url: "https://aicodinggym.com/" },
-                { name: "HyperStim?", url: "https://aismithlab.com/hyperstim/" },
+                { name: "HyperStim?", url: "https://hyperstim.aismithlab.com/" },
                 { name: "CoBRA 🏆", url: "https://cobra.clawder.ai" },
                 { name: "PersonalDataHub", url: "https://github.com/AISmithLab/PersonalDataHub" },
                 { name: "Privacy Detective", url: "https://privacy-detective.aismithlab.com/" },
